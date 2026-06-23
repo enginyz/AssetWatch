@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "YCrG0FsPF+4=",
+  "success": true,
+  "projectFilePath": "/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.API/AssetWatch.API.csproj",
+  "expectedPackageFiles": [
+    "/Users/engin_mac/.nuget/packages/microsoft.aspnetcore.openapi/9.0.9/microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "/Users/engin_mac/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
