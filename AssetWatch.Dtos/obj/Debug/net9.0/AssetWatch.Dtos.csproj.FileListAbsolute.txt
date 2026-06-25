@@ -1,0 +1,12 @@
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/bin/Debug/net9.0/AssetWatch.Dtos.deps.json
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/bin/Debug/net9.0/AssetWatch.Dtos.dll
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/bin/Debug/net9.0/AssetWatch.Dtos.pdb
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/obj/Debug/net9.0/AssetWatch.Dtos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/obj/Debug/net9.0/AssetWatch.Dtos.AssemblyInfoInputs.cache
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/obj/Debug/net9.0/AssetWatch.Dtos.AssemblyInfo.cs
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/obj/Debug/net9.0/AssetWatch.Dtos.csproj.CoreCompileInputs.cache
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/obj/Debug/net9.0/AssetWatch.Dtos.sourcelink.json
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/obj/Debug/net9.0/AssetWatch.Dtos.dll
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/obj/Debug/net9.0/refint/AssetWatch.Dtos.dll
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/obj/Debug/net9.0/AssetWatch.Dtos.pdb
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Dtos/obj/Debug/net9.0/ref/AssetWatch.Dtos.dll

@@ -1,0 +1,16 @@
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/bin/Debug/net9.0/AssetWatch.DataAccess.deps.json
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/bin/Debug/net9.0/AssetWatch.DataAccess.dll
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/bin/Debug/net9.0/AssetWatch.DataAccess.pdb
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/bin/Debug/net9.0/AssetWatch.Entities.dll
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/bin/Debug/net9.0/AssetWatch.Entities.pdb
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/AssetWatch.DataAccess.csproj.AssemblyReference.cache
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/AssetWatch.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/AssetWatch.DataAccess.AssemblyInfoInputs.cache
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/AssetWatch.DataAccess.AssemblyInfo.cs
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/AssetWatch.DataAccess.csproj.CoreCompileInputs.cache
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/AssetWatch.DataAccess.sourcelink.json
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/AssetWat.BE574070.Up2Date
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/AssetWatch.DataAccess.dll
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/refint/AssetWatch.DataAccess.dll
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/AssetWatch.DataAccess.pdb
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/Debug/net9.0/ref/AssetWatch.DataAccess.dll

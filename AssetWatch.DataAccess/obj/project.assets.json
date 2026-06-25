@@ -1,0 +1,96 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "AssetWatch.Entities/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/AssetWatch.Entities.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/AssetWatch.Entities.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AssetWatch.Entities/1.0.0": {
+      "type": "project",
+      "path": "../AssetWatch.Entities/AssetWatch.Entities.csproj",
+      "msbuildProject": "../AssetWatch.Entities/AssetWatch.Entities.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "AssetWatch.Entities >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/Users/engin_mac/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/AssetWatch.DataAccess.csproj",
+      "projectName": "AssetWatch.DataAccess",
+      "projectPath": "/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/AssetWatch.DataAccess.csproj",
+      "packagesPath": "/Users/engin_mac/.nuget/packages/",
+      "outputPath": "/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.DataAccess/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/Users/engin_mac/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "/usr/local/share/dotnet/library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Entities/AssetWatch.Entities.csproj": {
+              "projectPath": "/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Entities/AssetWatch.Entities.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

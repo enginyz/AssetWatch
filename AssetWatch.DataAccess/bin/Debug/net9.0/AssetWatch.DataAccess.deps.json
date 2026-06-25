@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "AssetWatch.DataAccess/1.0.0": {
+        "dependencies": {
+          "AssetWatch.Entities": "1.0.0"
+        },
+        "runtime": {
+          "AssetWatch.DataAccess.dll": {}
+        }
+      },
+      "AssetWatch.Entities/1.0.0": {
+        "runtime": {
+          "AssetWatch.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AssetWatch.DataAccess/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AssetWatch.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

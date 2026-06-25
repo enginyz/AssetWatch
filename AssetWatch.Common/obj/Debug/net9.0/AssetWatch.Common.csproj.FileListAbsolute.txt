@@ -1,0 +1,12 @@
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/bin/Debug/net9.0/AssetWatch.Common.deps.json
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/bin/Debug/net9.0/AssetWatch.Common.dll
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/bin/Debug/net9.0/AssetWatch.Common.pdb
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/obj/Debug/net9.0/AssetWatch.Common.GeneratedMSBuildEditorConfig.editorconfig
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/obj/Debug/net9.0/AssetWatch.Common.AssemblyInfoInputs.cache
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/obj/Debug/net9.0/AssetWatch.Common.AssemblyInfo.cs
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/obj/Debug/net9.0/AssetWatch.Common.csproj.CoreCompileInputs.cache
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/obj/Debug/net9.0/AssetWatch.Common.sourcelink.json
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/obj/Debug/net9.0/AssetWatch.Common.dll
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/obj/Debug/net9.0/refint/AssetWatch.Common.dll
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/obj/Debug/net9.0/AssetWatch.Common.pdb
+/Users/engin_mac/Downloads/BasicApiProjects/AssetWatch/AssetWatch.Common/obj/Debug/net9.0/ref/AssetWatch.Common.dll
